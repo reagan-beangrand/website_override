@@ -25,11 +25,11 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/website_override/css/website_override.css"
+#app_include_css = "/assets/website_override/css/custom.css"
 # app_include_js = "/assets/website_override/js/website_override.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/website_override/css/website_override.css"
+web_include_css = "/assets/website_override/css/custom.css"
 # web_include_js = "/assets/website_override/js/website_override.js"
 
 # include custom scss in every website theme (without file extension ".scss")
@@ -37,7 +37,7 @@ app_license = "mit"
 
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
-# webform_include_css = {"doctype": "public/css/doctype.css"}
+#webform_include_css = {"doctype": "public/css/contactus.css"}
 
 # include js in page
 # page_js = {"page" : "public/js/file.js"}
@@ -241,4 +241,9 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
+fixtures = [
+    {
+        #"doctype": "Website Settings" ,
+        #"doctype": "Portal Settings",    
+    }
+]
